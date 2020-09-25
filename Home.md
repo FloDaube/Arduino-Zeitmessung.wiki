@@ -6,6 +6,6 @@
 - 2x Lichtschranken
 - Spannungsversorung(wird hier nicht behandelt)
 
-##Software
+## Software
 - Visual Studio mit Arduino Extension
 - 
