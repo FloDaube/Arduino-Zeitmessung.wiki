@@ -1,1 +1,2 @@
-Entwickler Florian Daubenthaler
+Entwickler : Florian Daubenthaler
+Hobby Projekte frei zur Nutzung für jeden 
