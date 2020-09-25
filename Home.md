@@ -9,3 +9,7 @@
 ## Software
 - Visual Studio mit Arduino Extension
 - 
+
+# Installation
+
+Als erstes müssen Sie das Programm auf ihren Arduino Laden das machen sie mit der IDE
